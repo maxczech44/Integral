@@ -2,7 +2,7 @@
 // damit es danach auch ohne Internet startet.
 // Bei jedem neuen Build ändert sich BUILD (setzt scripts/nachbearbeiten.mjs ein). Dann lädt das Handy
 // die neue Version einmal im Hintergrund, und beim nächsten Start ist sie da.
-const BUILD = '714889b9b9';
+const BUILD = '2c7a567b22';
 const CACHE = 'integration-' + BUILD;
 const DATEIEN = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
